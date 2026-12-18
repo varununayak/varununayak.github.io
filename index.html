@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<!-- 
+<!--
                                         ________________________________________________________
                                         |                                                       |
                                         |       Well Hello! (^_^)                               |
@@ -13,348 +13,637 @@
                                         |        Thanks,                                        |
                                         |        Varun Nayak                                    |
                                         |_______________________________________________________|
- 
+
 -->
 
-
-<html lang="en-us">
+<html lang="en-US">
 
 <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Varun Nayak">
+  <meta name="description" content="Varun Nayak — Senior Robotics Software Engineer at Intrinsic (Google), working on robotics, physical AI, manipulation, and autonomy.">
 
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="theme" content="hugo-academic">
-    <meta name="generator" content="Hugo 0.49" />
-    <meta name="author" content="Varun Nayak">
-    <meta name="description" content="Robotics Engineer">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Roboto+Mono:wght@400;500&display=swap">
 
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    integrity="sha512-SfTiTlX6kk+qitfevl/7LibUOeJWlt9rbyDn92a1DqWOw9vWG2MFoays0sgObmWazO5BQPiFucnnEAjpAB+/Sw=="
+    crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.0/css/academicons.min.css"
+    integrity="sha512-GGGNUPDhnG8LEAEDsjqYIQns+Gu8RBs4j5XGlxl7UfRaZBhCCm5jenJkeJL8uPuOXGqgl8/H1gjlWQDRjd3cUQ=="
+    crossorigin="anonymous">
 
+  <link rel="stylesheet" href="/css/site.css">
 
-    <link rel="stylesheet" href="/css/highlight.min.css">
+  <link rel="alternate" href="https://www.varunnayak.com/index.xml" type="application/rss+xml" title="Varun Nayak">
+  <link rel="icon" type="image/png" href="/img/icon.png">
+  <link rel="apple-touch-icon" type="image/png" href="/img/apple-touch-icon.png">
+  <link rel="canonical" href="https://www.varunnayak.com/">
 
-
-
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/css/bootstrap.min.css"
-        integrity="sha512-6MXa8B6uaO18Hid6blRMetEIoPqHf7Ux1tnyIQdpt9qI5OACx7C+O3IVTr98vwGnlcg0LOLa02i9Y1HpVhlfiw=="
-        crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.0/css/academicons.min.css"
-        integrity="sha512-GGGNUPDhnG8LEAEDsjqYIQns+Gu8RBs4j5XGlxl7UfRaZBhCCm5jenJkeJL8uPuOXGqgl8/H1gjlWQDRjd3cUQ=="
-        crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
-        integrity="sha512-SfTiTlX6kk+qitfevl/7LibUOeJWlt9rbyDn92a1DqWOw9vWG2MFoays0sgObmWazO5BQPiFucnnEAjpAB+/Sw=="
-        crossorigin="anonymous">
-
-
-    <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Lato:400,700%7CMerriweather%7CRoboto+Mono">
-    <link rel="stylesheet" href="/css/hugo-academic.css">
-
-
-
-
-    <link rel="alternate" href="https://varununayak.github.io/index.xml" type="application/rss+xml" title="Varun Nayak">
-    <link rel="feed" href="https://varununayak.github.io/index.xml" type="application/rss+xml" title="Varun Nayak">
-
-    <link rel="icon" type="image/png" href="/img/icon.png"> <!-- This is the icon on top of the website -->
-    <link rel="apple-touch-icon" type="image/png" href="/img/apple-touch-icon.png">
-
-    <link rel="canonical" href="https://varununayak.github.io/">
-
-
-
-    <title>Varun Nayak</title>
-
+  <title>Varun Nayak — Robotics Software Engineer</title>
 </head>
 
-<body id="top" data-spy="scroll" data-target="#navbar-main" data-offset="71">
+<body id="top">
 
-    <div id="nav-placeholder"></div>
-    <script src="//code.jquery.com/jquery.min.js"></script>
-    <script> $.get("/nav.html", function (data) { $("#nav-placeholder").replaceWith(data); });</script>
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a class="nav-brand" href="#top">Varun Nayak</a>
 
-    <span id="homepage" style="display: none"></span>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
+        <span class="nav-toggle-bars" aria-hidden="true">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </span>
+      </button>
 
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about" data-section="about" class="active">About</a></li>
+          <li><a href="#background" data-section="background">Background</a></li>
+          <li><a href="#writing" data-section="writing">Writing</a></li>
+          <li><a href="#projects" data-section="projects">Projects</a></li>
+          <li>
+            <a href="/pdf/cv.pdf" target="_blank" rel="noopener noreferrer" class="nav-resume">
+              Resume <span aria-hidden="true">&#8599;</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
+  <main>
 
-    <section id="about" class="home-section">
-        <div class="container">
+    <!-- ================================================================
+         About / Hero
+         ================================================================ -->
+    <section id="about" class="section hero-section">
+      <div class="container">
+        <div class="about-grid" itemscope itemtype="https://schema.org/Person">
 
-
-
-
-            <div class="row" itemprop="author" itemscope itemtype="http://schema.org/Person"
-                itemref="person-email person-telephone person-address">
-                <div class="col-xs-12 col-md-4">
-                    <div id="profile">
-
-
-                        <div class="portrait"
-                            style="background-image: url('https://varununayak.github.io/img/varun_profile_3.png');"></div>
-                        <meta itemprop="image" content="https://varununayak.github.io/img/varun_profile_3.png">
-
-
-                        <div class="portrait-title">
-                            <h2 itemprop="name">Varun Nayak</h2>
-                            <h3 itemprop="jobTitle">Robotics Engineer</h3>
-
-                            <h3 itemprop="worksFor" itemscope itemtype="http://schema.org/Organization">
-                                <a href="https://www.intrinsic.ai/" target="_blank" itemprop="url">
-                                    <span itemprop="name">Intrinsic</span>
-                                </a>
-                            </h3>
-
-                        </div>
-
-                        <link itemprop="url" href="https://varununayak.github.io/">
-
-                        <ul class="social-icon" aria-hidden="true">
-
-
-                            <li>
-                                <a itemprop="sameAs" href="https://varununayak.github.io/pdf/cv.pdf" target="_blank">
-                                    <i class="fa fa-file-pdf-o big-icon"></i>
-                                </a>
-                            </li>
-
-
-                            <li>
-                                <a itemprop="sameAs" href="mailto:varunnayak3101@gmail.com" target="_blank">
-                                    <i class="fa fa-envelope big-icon"></i>
-                                </a>
-                            </li>
-
-
-                            <li>
-                                <a itemprop="sameAs" href="https://www.linkedin.com/in/varun-uday-nayak/"
-                                    target="_blank">
-                                    <i class="fa fa-linkedin big-icon"></i>
-                                </a>
-                            </li>
-
-
-                            <li>
-                                <a itemprop="sameAs" href="//github.com/varununayak" target="_blank">
-                                    <i class="fa fa-github big-icon"></i>
-                                </a>
-                            </li>
-
-
-                            <li>
-                                <a itemprop="sameAs" href="https://www.facebook.com/varun.u.nayak" target="_blank">
-                                    <i class="fa fa-facebook big-icon"></i>
-                                </a>
-                            </li>
-
-                            <li>
-                                <a itemprop="sameAs" href="https://www.quora.com/profile/Varun-Nayak-10"
-                                    target="_blank">
-                                    <i class="fa fa-quora big-icon"></i>
-                                </a>
-                            </li>
-
-                            <li>
-                                <a itemprop="sameAs"
-                                    href="https://scholar.google.co.in/citations?user=I-N4d1AAAAAJ&hl=en"
-                                    target="_blank">
-                                    <i class="fa fa-google big-icon"></i>
-                                </a>
-                            </li>
-
-
-                        </ul>
-
-                    </div>
-                </div>
-                <div class="col-xs-12 col-md-8" itemprop="description">
-
-
-
-                    <div class="typewriter">
-                        <h1>Hi, I'm Varun.</h1>
-                    </div>
-
-                    <br>
-                    <p> I am an engineer with a passion for building intelligent machines that can interact with
-                        the world around them. 
-                        
-                    </br></br>I am currently at <a href="https://www.intrinsic.ai/"
-                            target="_blank">Intrinsic</a>, a software and AI robotics group at Google, building a
-                        foundational software platform designed to make industrial robotics radically more accessible,
-                        flexible, and scalable. My efforts are focused towards unlocking the full potential of
-                        robotics and physical AI in the real world.
-                        </br></br>
-
-                        Previously, I spent six years at <a href="https://www.dexterity.ai/"
-                            target="_blank">Dexterity, Inc.</a>, a robotics startup focused on logistics automation.
-                        There, I led robotic application development for Dexterity's products, touching all aspects of
-                        robotics such as planning, control, perception, and software architecture.
-                        </br></br>
-
-                        I graduated from the <a href="https://me.stanford.edu/"
-                            target="_blank">Department of
-                            Mechanical Engineering</a> at <a href="https://www.stanford.edu/" target="_blank">Stanford
-                            University</a>, where I obtained a Master of Science degree specializing in Robotics and
-                        Artificial Intelligence. There, I had the opportunity not only to take but also teach courses
-                        taken by world renowned researchers such as <a
-                            href="https://en.wikipedia.org/wiki/Oussama_Khatib/" target="_blank">Dr. Oussama
-                            Khatib</a>.
-                        </br><br> I also spent a summer
-                        contributing to surgical robotic technology at <a href="https://www.aurishealth.com/"
-                            target="_blank">Auris Health, Inc.</a>, a
-                        startup that eventually got acquired by Johnson and Johnson.
-
-                    <p>I completed my Bachelors Degree in Mechanical Engineering from <a
-                            href="https://www.bits-pilani.ac.in/goa/" target="_blank">Birla Institute of Technology
-                            and Science, Pilani, India</a>.
-                        I finished my degree with a thesis under <a href="http://www.kostasalexis.com/"
-                            target="_blank">Dr.Kostas Alexis</a> at University of Nevada, Reno and robotics research at <a href="http://www.barc.gov.in/" target="_blank">Bhabha
-                            Atomic Research Center</a>, a government research facility in Mumbai, India.
-
-                        </br></br>
-                        You can find my full CV <a href="https://varununayak.github.io/pdf/cv.pdf"
-                            target="_blank">here</a>.
-                        </br></br></p>
-
-
-                    <div class="row">
-
-                        <div class="col-sm-8">
-                            <h3>Recent Work Experience </h3>
-                            <ul class="ul-edu fa-ul">
-
-                                <li style="background-image: url('../img/intrinsic_logo.png');">
-                                    <i class="fa-li fa"></i>
-                                    <div class="description">
-                                        <p class="course">Senior Robotics Software Engineer, 2026-Present</p>
-                                        <p class="institution">Intrinsic, Mountain View, CA</p>
-                                    </div>
-                                </li>
-
-                                <li style="background-image: url('../img/dexterityinc_logo.jpeg');">
-                                    <i class="fa-li fa"></i>
-                                    <div class="description">
-                                        <p class="course">Senior Robotics Engineer, 2020-2026</p>
-                                        <p class="institution">Dexterity, Inc., Redwood City, CA</p>
-                                    </div>
-                                </li>
-
-                                <li style="background-image: url('../img/auris.png');">
-                                    <i class="fa-li fa"></i>
-                                    <div class="description">
-                                        <p class="course">Robotics Software Engineer, Summer 2019</p>
-                                        <p class="institution">Auris Surgical (J&J Acquired), Redwood City, CA</p>
-                                    </div>
-                                </li>
-
-                        </div>
-
-
-                        <div class="col-sm-8">
-                            <h3>Education</h3>
-                            <ul class="ul-edu fa-ul">
-
-                                <li style="background-image: url('../img/rsz_stanford_logo.png');">
-                                    <i class="fa-li fa"></i>
-                                    <div class="description">
-                                        <p class="course">Master of Science in Engineering, Robotics, 2020</p>
-                                        <p class="institution">Stanford University, USA</p>
-                                    </div>
-                                </li>
-
-                                <li style="background-image: url('../img/bits_logo.png');">
-                                    <i class="fa-li fa"></i>
-                                    <div class="description">
-                                        <p class="course">Bachelor of Engineering (Honors), Mechanical, 2018</p>
-                                        <p class="institution">Birla Institute of Technology and Science (BITS),
-                                            Pilani, India</p>
-                                    </div>
-                                </li>
-
-                        </div>
-                        </ul>
-                        <div class="col-sm-4">
-                            <h3>Interests</h3>
-                            <ul class="ul-interests">
-
-                                <li>Robotic Manipulation </li>
-                                <li>Mobile Robots</li>
-                                <li>Controls, Planning and Estimation</li>
-                                <li>Artificial Intelligence</li>
-                                <li>Mechatronics</li>
-
-                            </ul>
-                        </div>
-
-
-                    </div>
-                </div>
+          <aside class="profile-card">
+            <div class="portrait-wrap">
+              <img src="/img/varun_profile_3.png" alt="Portrait of Varun Nayak" class="portrait-img" itemprop="image">
             </div>
 
+            <h2 class="profile-name" itemprop="name">Varun Nayak</h2>
+            <p class="profile-role" itemprop="jobTitle">Robotics Software Engineer</p>
+            <p class="profile-org" itemprop="worksFor" itemscope itemtype="https://schema.org/Organization">
+              <a href="https://www.intrinsic.ai/" target="_blank" rel="noopener noreferrer" itemprop="url">
+                <span itemprop="name">Intrinsic</span>
+              </a>
+            </p>
+
+            <link itemprop="url" href="https://www.varunnayak.com/">
+
+            <ul class="social-list" aria-label="Profile links">
+              <li>
+                <a class="social-link" href="/pdf/cv.pdf" target="_blank" rel="noopener noreferrer" title="Resume / CV" aria-label="Resume / CV" itemprop="sameAs">
+                  <i class="fa fa-file-pdf-o" aria-hidden="true"></i>
+                </a>
+              </li>
+              <li>
+                <a class="social-link" href="mailto:varunnayak3101@gmail.com" title="Email" aria-label="Email" itemprop="sameAs">
+                  <i class="fa fa-envelope" aria-hidden="true"></i>
+                </a>
+              </li>
+              <li>
+                <a class="social-link" href="https://www.linkedin.com/in/varun-uday-nayak/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn" itemprop="sameAs">
+                  <i class="fa fa-linkedin" aria-hidden="true"></i>
+                </a>
+              </li>
+              <li>
+                <a class="social-link" href="https://github.com/varununayak" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub" itemprop="sameAs">
+                  <i class="fa fa-github" aria-hidden="true"></i>
+                </a>
+              </li>
+              <li>
+                <a class="social-link" href="https://scholar.google.co.in/citations?user=I-N4d1AAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Google Scholar" itemprop="sameAs">
+                  <i class="ai ai-google-scholar" aria-hidden="true"></i>
+                </a>
+              </li>
+              <li>
+                <a class="social-link" href="https://www.quora.com/profile/Varun-Nayak-10" target="_blank" rel="noopener noreferrer" title="Quora" aria-label="Quora" itemprop="sameAs">
+                  <i class="fa fa-quora" aria-hidden="true"></i>
+                </a>
+              </li>
+              <li>
+                <a class="social-link" href="https://www.facebook.com/varun.u.nayak" target="_blank" rel="noopener noreferrer" title="Facebook" aria-label="Facebook" itemprop="sameAs">
+                  <i class="fa fa-facebook" aria-hidden="true"></i>
+                </a>
+              </li>
+            </ul>
+          </aside>
+
+          <div class="bio-content prose" itemprop="description">
+            <h1 class="hero-greeting">Hi, I'm Varun.</h1>
+
+            <p class="bio-lead">
+              I am an engineer with a passion for building intelligent machines that can interact with the world around them.
+            </p>
+
+            <p>
+              I am currently at <a href="https://www.intrinsic.ai/" target="_blank" rel="noopener noreferrer">Intrinsic</a>, a software and AI robotics group at Google, building a foundational software platform designed to make industrial robotics radically more accessible, flexible, and scalable. My efforts are focused on unlocking the full potential of robotics and physical AI in the real world.
+            </p>
+
+            <p>
+              Previously, I spent six years at <a href="https://www.dexterity.ai/" target="_blank" rel="noopener noreferrer">Dexterity, Inc.</a>, a robotics startup focused on logistics automation. There, I led robotic application development for Dexterity's products, touching all aspects of robotics including planning, control, perception, and software architecture.
+            </p>
+
+            <p>
+              I graduated from the <a href="https://me.stanford.edu/" target="_blank" rel="noopener noreferrer">Department of Mechanical Engineering</a> at <a href="https://www.stanford.edu/" target="_blank" rel="noopener noreferrer">Stanford University</a> with a Master of Science specializing in Robotics and Artificial Intelligence, where I had the opportunity both to take and to teach courses led by researchers such as <a href="https://en.wikipedia.org/wiki/Oussama_Khatib" target="_blank" rel="noopener noreferrer">Dr. Oussama Khatib</a>. I also spent a summer contributing to surgical robotics at <a href="https://www.aurishealth.com/" target="_blank" rel="noopener noreferrer">Auris Health, Inc.</a> (acquired by Johnson &amp; Johnson).
+            </p>
+
+            <p>
+              I completed my Bachelor's degree in Mechanical Engineering from <a href="https://www.bits-pilani.ac.in/goa/" target="_blank" rel="noopener noreferrer">Birla Institute of Technology and Science, Pilani</a>, finishing with a thesis under <a href="http://www.kostasalexis.com/" target="_blank" rel="noopener noreferrer">Dr. Kostas Alexis</a> at the University of Nevada, Reno and robotics research at <a href="http://www.barc.gov.in/" target="_blank" rel="noopener noreferrer">Bhabha Atomic Research Center</a> in Mumbai, India.
+            </p>
+          </div>
+
         </div>
+      </div>
     </section>
 
-
-
-
-    <footer class="site-footer">
-        <div class="container">
-            <p class="powered-by">
-
-                &copy;
-                <script>document.write(new Date().getFullYear());</script> Varun Nayak &middot;
-
-                Powered by the <a href="https://github.com/gcushen/hugo-academic" target="_blank">Academic
-                    theme</a> for <a href="http://gohugo.io" target="_blank">Hugo</a>.
-
-                <span class="pull-right" aria-hidden="true">
-                    <a href="#" id="back_to_top">
-                        <span class="button_icon">
-                            <i class="fa fa-chevron-up fa-2x"></i>
-                        </span>
-                    </a>
-                </span>
-
-            </p>
+    <!-- ================================================================
+         Background (Experience, Education & Interests)
+         ================================================================ -->
+    <section id="background" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Background</h2>
+            <p class="section-subtitle">Industry experience, academic training, and areas of focus.</p>
+          </div>
         </div>
-    </footer>
 
+        <div class="background-grid">
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/1.12.4/jquery.min.js"
-        integrity="sha512-jGsMH83oKe9asCpkOVkBnUrDDTp8wl+adkB2D+//JtlxO4SrLoJdhbOysIFQJloQFD+C4Fl1rMsQZF76JjV0eQ=="
-        crossorigin="anonymous"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.imagesloaded/4.1.2/imagesloaded.pkgd.min.js"
-        integrity="sha512-iHzEu7GbSc705hE2skyH6/AlTpOfBmkx7nUqTLGzPYR+C1tRaItbRlJ7hT/D3YQ9SV0fqLKzp4XY9wKulTBGTw=="
-        crossorigin="anonymous"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/1.19.1/TweenMax.min.js"
-        integrity="sha512-Z5heTz36xTemt1TbtbfXtTq5lMfYnOkXM2/eWcTTiLU01+Sw4ku1i7vScDc8fWhrP2abz9GQzgKH5NGBLoYlAw=="
-        crossorigin="anonymous"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/1.19.1/plugins/ScrollToPlugin.min.js"
-        integrity="sha512-CDeU7pRtkPX6XJtF/gcFWlEwyaX7mcAp5sO3VIu/ylsdR74wEw4wmBpD5yYTrmMAiAboi9thyBUr1vXRPA7t0Q=="
-        crossorigin="anonymous"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"
-        integrity="sha512-iztkobsvnjKfAtTNdHkGVjAYTrrtlC7mGp/54c40wowO7LhURYl3gVzzcEqGl/qKXQltJ2HwMrdLcNUdo+N/RQ=="
-        crossorigin="anonymous"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.isotope/3.0.4/isotope.pkgd.min.js"
-        integrity="sha512-VDBOIlDbuC4VWxGJNmuFRQ0Li0SKkDpmGyuhAG5LTDLd/dJ/S0WMVxriR2Y+CyPL5gzjpN4f/6iqWVBJlht0tQ=="
-        crossorigin="anonymous"></script>
+          <div>
+            <h3 class="subsection-title">Experience</h3>
+            <ul class="timeline-list">
+              <li class="timeline-item">
+                <div class="timeline-logo">
+                  <img src="/img/intrinsic_logo.png" alt="Intrinsic logo" loading="lazy">
+                </div>
+                <div class="timeline-body">
+                  <div class="timeline-top">
+                    <h4 class="timeline-role">Senior Robotics Software Engineer</h4>
+                    <span class="timeline-date">2026 &ndash; Present</span>
+                  </div>
+                  <p class="timeline-org">Intrinsic, Mountain View, CA</p>
+                </div>
+              </li>
 
-    <script src="/js/hugo-academic.js"></script>
+              <li class="timeline-item">
+                <div class="timeline-logo">
+                  <img src="/img/dexterityinc_logo.jpeg" alt="Dexterity logo" loading="lazy">
+                </div>
+                <div class="timeline-body">
+                  <div class="timeline-top">
+                    <h4 class="timeline-role">Senior Robotics Engineer</h4>
+                    <span class="timeline-date">2020 &ndash; 2026</span>
+                  </div>
+                  <p class="timeline-org">Dexterity, Inc., Redwood City, CA</p>
+                </div>
+              </li>
 
+              <li class="timeline-item">
+                <div class="timeline-logo">
+                  <img src="/img/auris.png" alt="Auris Health logo" loading="lazy">
+                </div>
+                <div class="timeline-body">
+                  <div class="timeline-top">
+                    <h4 class="timeline-role">Robotics Software Engineer</h4>
+                    <span class="timeline-date">Summer 2019</span>
+                  </div>
+                  <p class="timeline-org">Auris Surgical (J&amp;J Acquired), Redwood City, CA</p>
+                </div>
+              </li>
+            </ul>
+          </div>
 
+          <div>
+            <h3 class="subsection-title">Education</h3>
+            <ul class="timeline-list">
+              <li class="timeline-item">
+                <div class="timeline-logo">
+                  <img src="/img/stanford_logo.png" alt="Stanford University logo" loading="lazy">
+                </div>
+                <div class="timeline-body">
+                  <div class="timeline-top">
+                    <h4 class="timeline-role">M.S. in Engineering, Robotics</h4>
+                    <span class="timeline-date">2020</span>
+                  </div>
+                  <p class="timeline-org">Stanford University, USA</p>
+                </div>
+              </li>
 
+              <li class="timeline-item">
+                <div class="timeline-logo">
+                  <img src="/img/bits_logo.png" alt="BITS Pilani logo" loading="lazy">
+                </div>
+                <div class="timeline-body">
+                  <div class="timeline-top">
+                    <h4 class="timeline-role">B.E. (Honors), Mechanical Engineering</h4>
+                    <span class="timeline-date">2018</span>
+                  </div>
+                  <p class="timeline-org">BITS Pilani, India</p>
+                </div>
+              </li>
+            </ul>
+          </div>
 
+        </div>
 
-    <script src="//cdnjs.cloudflare.com/ajax/libs/highlight.js/9.9.0/highlight.min.js"></script>
+        <div class="interests-block">
+          <h3 class="subsection-title">Interests</h3>
+          <ul class="interest-tags">
+            <li class="interest-tag">Robotic Manipulation</li>
+            <li class="interest-tag">Mobile Robots</li>
+            <li class="interest-tag">Controls, Planning &amp; Estimation</li>
+            <li class="interest-tag">Artificial Intelligence</li>
+            <li class="interest-tag">Mechatronics</li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
+    <!-- ================================================================
+         Writing / Blog
+         ================================================================ -->
+    <section id="writing" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Writing</h2>
+            <p class="section-subtitle">Technical notes on robotics, physical AI, and software design.</p>
+          </div>
+        </div>
 
+        <!-- Featured on-site article -->
+        <article class="featured-post">
+          <a href="/blog/microvla/" class="featured-media">
+            <img src="/img/micro_vla_demo.gif" alt="microVLA autoregressive rollouts reaching red, green, and blue targets" loading="lazy">
+          </a>
 
+          <div>
+            <div class="post-kicker">
+              <span>Featured Post</span>
+              <span class="sep">&middot;</span>
+              <time datetime="2026-11-04">Nov 04, 2026</time>
+            </div>
+            <h3 class="featured-title">
+              <a href="/blog/microvla/">microVLA: Demystifying Vision-Language-Action Models from First Principles</a>
+            </h3>
+            <p class="featured-excerpt">
+              Inspired by Andrej Karpathy's microgpt, I built a single-file, zero-dependency PyTorch implementation of an RT-2 style Vision-Language-Action (VLA) model (~360 lines of core code) that trains and runs closed-loop robotic inference on a CPU in under 30 seconds.
+            </p>
+            <div class="featured-links">
+              <a href="/blog/microvla/">Read Article &rarr;</a>
+              <a href="https://github.com/varununayak/microvla" target="_blank" rel="noopener noreferrer" class="secondary-link">
+                <i class="fa fa-github" aria-hidden="true"></i> GitHub Repo &#8599;
+              </a>
+            </div>
+          </div>
+        </article>
 
+        <!-- Chronological archive (newest first) -->
+        <ul class="writing-list">
 
-    <script>hljs.initHighlightingOnLoad();</script>
+          <li class="writing-item">
+            <a class="writing-link" href="https://www.linkedin.com/pulse/testing-when-code-writes-itself-lessons-from-robotics-varun-nayak-sz1jc/" target="_blank" rel="noopener noreferrer">
+              <div>
+                <h3 class="writing-title">Testing When the Code Writes Itself: Lessons from Robotics</h3>
+                <p class="writing-excerpt">
+                  Some thoughts on how AI is changing how we should approach testing, and how this parallels the non-deterministic world robotics software engineers have been navigating all along.
+                </p>
+              </div>
+              <div class="writing-meta">
+                <time class="writing-date" datetime="2026-05-17">May 17, 2026</time>
+                <span class="source-badge">LinkedIn &#8599;</span>
+              </div>
+            </a>
+          </li>
 
+          <li class="writing-item">
+            <a class="writing-link" href="https://medium.com/@varunnayak3101/a-quick-guide-to-hopefully-quick-code-reviews-e04f39141d32" target="_blank" rel="noopener noreferrer">
+              <div>
+                <h3 class="writing-title">My Code Review Guide</h3>
+                <p class="writing-excerpt">
+                  A quick guide to (hopefully) quick code reviews.
+                </p>
+              </div>
+              <div class="writing-meta">
+                <time class="writing-date" datetime="2024-07-04">Jul 04, 2024</time>
+                <span class="source-badge">Medium &#8599;</span>
+              </div>
+            </a>
+          </li>
 
+          <li class="writing-item">
+            <a class="writing-link" href="https://medium.com/@varunnayak3101/my-experience-judging-a-first-robotics-competition-42021d6281d7" target="_blank" rel="noopener noreferrer">
+              <div>
+                <h3 class="writing-title">My Experience Judging a FIRST Robotics Competition</h3>
+                <p class="writing-excerpt">
+                  An experience that left a lasting impression on me&mdash;if only there were such competitions in India.
+                </p>
+              </div>
+              <div class="writing-meta">
+                <time class="writing-date" datetime="2024-03-07">Mar 07, 2024</time>
+                <span class="source-badge">Medium &#8599;</span>
+              </div>
+            </a>
+          </li>
 
+          <li class="writing-item">
+            <a class="writing-link" href="https://medium.com/@varunnayak3101/technical-debt-in-robotics-software-4c6ee5f4c08b" target="_blank" rel="noopener noreferrer">
+              <div>
+                <h3 class="writing-title">Technical Debt in Robotics Software</h3>
+                <p class="writing-excerpt">
+                  Developing robotics software that works is hard. Developing robotics software that works and generalizes is harder. Even the most capable engineers are bound to accrue technical debt along the way.
+                </p>
+              </div>
+              <div class="writing-meta">
+                <time class="writing-date" datetime="2023-12-29">Dec 29, 2023</time>
+                <span class="source-badge">Medium &#8599;</span>
+              </div>
+            </a>
+          </li>
 
+          <li class="writing-item">
+            <a class="writing-link" href="https://medium.com/@varunnayak3101/building-a-ros-2-node-in-golang-d5364e23798b" target="_blank" rel="noopener noreferrer">
+              <div>
+                <h3 class="writing-title">Building a ROS 2 Node in Golang</h3>
+                <p class="writing-excerpt">
+                  The robotics landscape is dominated by Python and C++, and for good reason. Here is a look at building a ROS 2 node in Go instead.
+                </p>
+              </div>
+              <div class="writing-meta">
+                <time class="writing-date" datetime="2023-12-10">Dec 10, 2023</time>
+                <span class="source-badge">Medium &#8599;</span>
+              </div>
+            </a>
+          </li>
+
+          <li class="writing-item">
+            <a class="writing-link" href="https://medium.com/@varunnayak3101/how-should-you-approach-refactoring-examples-in-python-4ca20f16447f/" target="_blank" rel="noopener noreferrer">
+              <div>
+                <h3 class="writing-title">How Should You Approach Refactoring? Examples in Python</h3>
+                <p class="writing-excerpt">
+                  Code that "works" is not good enough&mdash;a practical look at cleaning up structure, readability, and abstractions in Python.
+                </p>
+              </div>
+              <div class="writing-meta">
+                <time class="writing-date" datetime="2023-12-01">Dec 01, 2023</time>
+                <span class="source-badge">Medium &#8599;</span>
+              </div>
+            </a>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Selected Projects
+         ================================================================ -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Selected Projects</h2>
+            <p class="section-subtitle">Robotics, autonomy, state estimation, and machine learning builds.</p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-filter="autonomy" aria-pressed="false">Autonomy &amp; Controls</button>
+            <button type="button" class="filter-btn" data-filter="manipulation" aria-pressed="false">Manipulation &amp; Hardware</button>
+            <button type="button" class="filter-btn" data-filter="ml" aria-pressed="false">ML &amp; Perception</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+
+          <article class="project-card" data-category="autonomy">
+            <a href="https://varunnayak3101.wixsite.com/varununayak/projects#comp-j8q76szj4balata" target="_blank" rel="noopener noreferrer" class="project-thumb">
+              <img src="/img/vw.jpg" alt="Autonomous Volkswagen Golf GTI on an oval track" loading="lazy">
+            </a>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="project-tag">Controls</span>
+                <span class="project-tag">Autonomous Driving</span>
+              </div>
+              <h3 class="project-title">
+                <a href="https://varunnayak3101.wixsite.com/varununayak/projects#comp-j8q76szj4balata" target="_blank" rel="noopener noreferrer">
+                  Autonomous Racing on a Volkswagen GTI
+                </a>
+              </h3>
+              <p class="project-desc">
+                Developed trajectory-tracking controllers guiding a Volkswagen Golf GTI around an oval track at speed while respecting ride-comfort motion constraints.
+              </p>
+              <div class="project-footer">
+                <a href="https://varunnayak3101.wixsite.com/varununayak/projects#comp-j8q76szj4balata" target="_blank" rel="noopener noreferrer">
+                  Project Details &#8599;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="manipulation">
+            <a href="https://varunnayak3101.wixsite.com/varununayak/projects#comp-jx5hek00" target="_blank" rel="noopener noreferrer" class="project-thumb">
+              <img src="/img/crokinole.jpg" alt="7-DOF robot arm playing Crokinole" loading="lazy">
+            </a>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="project-tag">Manipulation</span>
+                <span class="project-tag">Torque Control</span>
+              </div>
+              <h3 class="project-title">
+                <a href="https://varunnayak3101.wixsite.com/varununayak/projects#comp-jx5hek00" target="_blank" rel="noopener noreferrer">
+                  Robot Arm Crokinole
+                </a>
+              </h3>
+              <p class="project-desc">
+                Explored the versatility of torque-controlled manipulators by programming a 7-DOF robot arm to aim and flick pucks in the board game Crokinole.
+              </p>
+              <div class="project-footer">
+                <a href="https://varunnayak3101.wixsite.com/varununayak/projects#comp-jx5hek00" target="_blank" rel="noopener noreferrer">
+                  Project Details &#8599;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="autonomy manipulation">
+            <a href="https://varunnayak3101.wixsite.com/varununayak/projects#comp-jtaxpnry" target="_blank" rel="noopener noreferrer" class="project-thumb">
+              <img src="/img/turtlebot.png" alt="Turtlebot autonomous exploration and delivery" loading="lazy">
+            </a>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="project-tag">ROS</span>
+                <span class="project-tag">SLAM &amp; Navigation</span>
+              </div>
+              <h3 class="project-title">
+                <a href="https://varunnayak3101.wixsite.com/varununayak/projects#comp-jtaxpnry" target="_blank" rel="noopener noreferrer">
+                  Autonomous Exploration &amp; Delivery with Turtlebot
+                </a>
+              </h3>
+              <p class="project-desc">
+                Built ROS packages enabling a Turtlebot to autonomously map, explore, and navigate a mock environment to pick up and deliver items.
+              </p>
+              <div class="project-footer">
+                <a href="https://varunnayak3101.wixsite.com/varununayak/projects#comp-jtaxpnry" target="_blank" rel="noopener noreferrer">
+                  Project Details &#8599;
+                </a>
+                <a href="/project/turtlebot/">
+                  Demo Video &rarr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="manipulation autonomy">
+            <a href="https://github.com/varununayak/aerial_manipulation" target="_blank" rel="noopener noreferrer" class="project-thumb">
+              <img src="/img/aerialman.png" alt="Lightweight aerial manipulator for inspection" loading="lazy">
+            </a>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="project-tag">Aerial Robotics</span>
+                <span class="project-tag">Control</span>
+              </div>
+              <h3 class="project-title">
+                <a href="https://github.com/varununayak/aerial_manipulation" target="_blank" rel="noopener noreferrer">
+                  Aerial Manipulation
+                </a>
+              </h3>
+              <p class="project-desc">
+                Design and control of a lightweight aerial manipulator for contact-based inspection&mdash;functioning like a flying hand.
+              </p>
+              <div class="project-footer">
+                <a href="https://github.com/varununayak/aerial_manipulation" target="_blank" rel="noopener noreferrer">
+                  <i class="fa fa-github" aria-hidden="true"></i> GitHub &#8599;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="manipulation">
+            <div class="project-thumb">
+              <img src="/img/me218bots.jpg" alt="Autonomous differential drive robot built for Stanford ME218B" loading="lazy">
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="project-tag">Mechatronics</span>
+                <span class="project-tag">Embedded C</span>
+              </div>
+              <h3 class="project-title">
+                Building an Autonomous Robot from Scratch &mdash; ME218
+              </h3>
+              <p class="project-desc">
+                An autonomous differential-drive robot built from scratch for Stanford's ME218B course to pick up, sort, and deposit colored balls using beacon and line localization.
+              </p>
+              <div class="project-footer">
+                <span class="project-note">Stanford ME218B Hardware Build</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="autonomy">
+            <a href="https://github.com/varununayak/sideslip_estimation_aa273" target="_blank" rel="noopener noreferrer" class="project-thumb is-diagram">
+              <img src="/img/sideslip.png" alt="UKF side-slip angle estimation performance plots" loading="lazy">
+            </a>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="project-tag">State Estimation</span>
+                <span class="project-tag">EKF / UKF / PF</span>
+              </div>
+              <h3 class="project-title">
+                <a href="https://github.com/varununayak/sideslip_estimation_aa273" target="_blank" rel="noopener noreferrer">
+                  Side-Slip Angle Estimation for a Vehicle
+                </a>
+              </h3>
+              <p class="project-desc">
+                Fused IMU measurements with vehicle dynamics models to estimate side-slip angle using Extended Kalman, Unscented Kalman, and Particle Filters.
+              </p>
+              <div class="project-footer">
+                <a href="https://github.com/varununayak/sideslip_estimation_aa273" target="_blank" rel="noopener noreferrer">
+                  <i class="fa fa-github" aria-hidden="true"></i> GitHub &#8599;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="ml autonomy">
+            <a href="https://github.com/varununayak/autonomous_offroading_aa228_project" target="_blank" rel="noopener noreferrer" class="project-thumb is-diagram">
+              <img src="/img/offroad.svg" alt="Terrain elevation and comfort-aware velocity planning profile" loading="lazy">
+            </a>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="project-tag">Reinforcement Learning</span>
+                <span class="project-tag">Planning</span>
+              </div>
+              <h3 class="project-title">
+                <a href="https://github.com/varununayak/autonomous_offroading_aa228_project" target="_blank" rel="noopener noreferrer">
+                  RL-Based Velocity Planning for Offroad Vehicles
+                </a>
+              </h3>
+              <p class="project-desc">
+                Developed a reinforcement learning velocity planner that prioritizes passenger comfort given finite lookahead knowledge of rough terrain ahead.
+              </p>
+              <div class="project-footer">
+                <a href="https://github.com/varununayak/autonomous_offroading_aa228_project" target="_blank" rel="noopener noreferrer">
+                  <i class="fa fa-github" aria-hidden="true"></i> GitHub &#8599;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="ml">
+            <a href="https://www.youtube.com/watch?v=R5IdwELFCHM" target="_blank" rel="noopener noreferrer" class="project-thumb">
+              <img src="/img/odom.jpg" alt="Visual odometry on KITTI dataset using optical flow and stereo depth" loading="lazy">
+            </a>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="project-tag">Deep Learning</span>
+                <span class="project-tag">Computer Vision</span>
+              </div>
+              <h3 class="project-title">
+                <a href="https://www.youtube.com/watch?v=R5IdwELFCHM" target="_blank" rel="noopener noreferrer">
+                  Vehicle Odometry with Deep CNNs on KITTI
+                </a>
+              </h3>
+              <p class="project-desc">
+                A deep convolutional network combining optical flow and stereo depth to estimate ego-vehicle pose on the KITTI driving benchmark.
+              </p>
+              <div class="project-footer">
+                <a href="https://www.youtube.com/watch?v=R5IdwELFCHM" target="_blank" rel="noopener noreferrer">
+                  <i class="fa fa-play-circle-o" aria-hidden="true"></i> Watch Video &#8599;
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="copyright-year">2026</span> Varun Nayak</p>
+      <div class="footer-links">
+        <a href="mailto:varunnayak3101@gmail.com">Email</a>
+        <a href="https://github.com/varununayak" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/varun-uday-nayak/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/site.js"></script>
 
 </body>
 

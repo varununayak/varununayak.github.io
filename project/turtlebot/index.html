@@ -1,64 +1,95 @@
 <!DOCTYPE html>
-<html lang="en-us">
-<head>
+<html lang="en-US">
 
+<head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="theme" content="hugo-academic">
-  <meta name="generator" content="Hugo 0.49" />
   <meta name="author" content="Varun Nayak">
-  <meta name="description" content="Robotics Engineer">
+  <meta name="description" content="Autonomous Exploration and Food Pickup/Delivery using a Turtlebot">
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Roboto+Mono:wght@400;500&display=swap">
 
-    <link rel="stylesheet" href="/css/highlight.min.css">
-
-
-
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/css/bootstrap.min.css" integrity="sha512-6MXa8B6uaO18Hid6blRMetEIoPqHf7Ux1tnyIQdpt9qI5OACx7C+O3IVTr98vwGnlcg0LOLa02i9Y1HpVhlfiw==" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.0/css/academicons.min.css" integrity="sha512-GGGNUPDhnG8LEAEDsjqYIQns+Gu8RBs4j5XGlxl7UfRaZBhCCm5jenJkeJL8uPuOXGqgl8/H1gjlWQDRjd3cUQ==" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" integrity="sha512-SfTiTlX6kk+qitfevl/7LibUOeJWlt9rbyDn92a1DqWOw9vWG2MFoays0sgObmWazO5BQPiFucnnEAjpAB+/Sw==" crossorigin="anonymous">
-
-
-  <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Lato:400,700%7CMerriweather%7CRoboto+Mono">
-  <link rel="stylesheet" href="/css/hugo-academic.css">
-
-
-
-
-  <link rel="alternate" href="https://varununayak.github.io/index.xml" type="application/rss+xml" title="Ashar Alam">
-  <link rel="feed" href="https://varununayak.github.io/index.xml" type="application/rss+xml" title="Ashar Alam">
+  <link rel="stylesheet" href="/css/site.css">
 
   <link rel="icon" type="image/png" href="/img/icon.png">
   <link rel="apple-touch-icon" type="image/png" href="/img/apple-touch-icon.png">
+  <link rel="canonical" href="https://www.varunnayak.com/project/turtlebot/">
 
-  <link rel="canonical" href="https://varununayak.github.io/project/turtlebot/">
+  <title>Autonomous Exploration and Pickup/Delivery | Varun Nayak</title>
+</head>
 
-  <title>Autonomous Exploration and Pickup Delivery| Varun Nayak</title>
+<body id="top">
 
-  </head>
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a class="nav-brand" href="/">Varun Nayak</a>
 
-  <body id="top" data-spy="scroll" data-target="#navbar-main" data-offset="71">
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
+        <span class="nav-toggle-bars" aria-hidden="true">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </span>
+      </button>
 
-    <div id="nav-placeholder"></div>
-    <script src="//code.jquery.com/jquery.min.js"></script>
-    <script> $.get("/nav.html", function(data){$("#nav-placeholder").replaceWith(data);});</script>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="/#about">About</a></li>
+          <li><a href="/#background">Background</a></li>
+          <li><a href="/#writing">Writing</a></li>
+          <li><a href="/#projects" class="active">Projects</a></li>
+          <li>
+            <a href="/pdf/cv.pdf" target="_blank" rel="noopener noreferrer" class="nav-resume">
+              Resume <span aria-hidden="true">&#8599;</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-    <article class="article article-project" itemscope itemtype="http://schema.org/Article">
+  <main class="article-main">
+    <article class="article-container" itemscope itemtype="https://schema.org/Article">
 
-      <div class="article-container article-style">
-    
-        <div class="article-title">
-          <h1 itemprop="name">Autonomous Food Pickup/Delivery using Turtlebot&#153</h1>
-        </div> 
-        <br><br>
+      <a href="/#projects" class="back-link">&larr; Back to Projects</a>
+
+      <header class="article-header-block">
+        <h1 itemprop="name">Autonomous Food Pickup/Delivery using Turtlebot</h1>
+        <div class="article-meta-row">
+          <span>ROS &middot; SLAM &middot; Autonomous Navigation</span>
+        </div>
+      </header>
+
+      <div class="article-body prose">
         <p>
-
-          <iframe width="560" height="315" src="https://www.youtube.com/embed/K_kqTDShgIc" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          Developed ROS packages enabling a Turtlebot to autonomously explore and map a mock environment, localize food stations, and navigate to pick up and deliver requested items.
         </p>
 
-        
+        <div class="video-embed">
+          <iframe src="https://www.youtube.com/embed/K_kqTDShgIc" title="Autonomous Food Pickup/Delivery using Turtlebot" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
 
+        <p>
+          <a href="https://varunnayak3101.wixsite.com/varununayak/projects#comp-jtaxpnry" target="_blank" rel="noopener noreferrer">View full project write-up &#8599;</a>
+        </p>
       </div>
-  </body>
+
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="copyright-year">2026</span> Varun Nayak</p>
+      <div class="footer-links">
+        <a href="/#projects">All Projects</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/site.js"></script>
+
+</body>
+
 </html>
