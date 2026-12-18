@@ -174,7 +174,6 @@
         <div class="section-header">
           <div>
             <h2 class="section-title">Background</h2>
-            <p class="section-subtitle">Industry experience, academic training, and areas of focus.</p>
           </div>
         </div>
 
@@ -448,6 +447,9 @@
                 <a href="https://varunnayak3101.wixsite.com/varununayak/projects#comp-j8q76szj4balata" target="_blank" rel="noopener noreferrer">
                   Project Details &#8599;
                 </a>
+                <button type="button" class="project-lab-link" data-open-lab="pid">
+                  Tune PID &rarr;
+                </button>
               </div>
             </div>
           </article>
@@ -639,11 +641,80 @@
         <a href="mailto:varunnayak3101@gmail.com">Email</a>
         <a href="https://github.com/varununayak" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="https://www.linkedin.com/in/varun-uday-nayak/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <button type="button" class="footer-lab-trigger" data-open-lab="pid" title="Interactive robotics demos">Lab</button>
       </div>
     </div>
   </footer>
 
+  <!-- Subtle Interactive Robotics Lab Modal -->
+  <div class="lab-backdrop" id="lab-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Robotics Lab">
+    <div class="lab-modal">
+      <div class="lab-header">
+        <div class="lab-tabs" role="tablist" aria-label="Robotics Lab demos">
+          <button type="button" class="lab-tab active" role="tab" aria-selected="true" data-lab-tab="pid">PID Racer</button>
+          <button type="button" class="lab-tab" role="tab" aria-selected="false" data-lab-tab="ik">IK Arm</button>
+        </div>
+        <button type="button" class="lab-close" id="lab-close" aria-label="Close Robotics Lab">&times;</button>
+      </div>
+
+      <div class="lab-body">
+        <!-- PID Racer Panel -->
+        <div class="lab-panel active" data-lab-panel="pid">
+          <div class="lab-intro">
+            <p>Tune the autonomous steering PID gains to balance tracking accuracy and ride comfort.</p>
+            <div class="lab-stats">
+              <span>Comfort <strong id="pid-comfort">100%</strong></span>
+              <span>CTE <strong id="pid-cte">0.0px</strong></span>
+              <span>Lap <strong id="pid-lap">&mdash;</strong></span>
+              <span>Best <strong id="pid-best-lap">&mdash;</strong></span>
+            </div>
+          </div>
+          <div class="lab-canvas-wrap">
+            <canvas id="pid-canvas" class="lab-canvas" width="640" height="370"></canvas>
+          </div>
+          <div class="pid-sliders">
+            <div class="pid-slider-group">
+              <label for="pid-kp"><span>K<sub>p</sub> (Proportional)</span><strong id="pid-kp-val">0.022</strong></label>
+              <input id="pid-kp" type="range" min="0.002" max="0.080" step="0.001" value="0.022">
+            </div>
+            <div class="pid-slider-group">
+              <label for="pid-ki"><span>K<sub>i</sub> (Integral)</span><strong id="pid-ki-val">0.002</strong></label>
+              <input id="pid-ki" type="range" min="0.000" max="0.020" step="0.001" value="0.002">
+            </div>
+            <div class="pid-slider-group">
+              <label for="pid-kd"><span>K<sub>d</sub> (Derivative)</span><strong id="pid-kd-val">0.015</strong></label>
+              <input id="pid-kd" type="range" min="0.000" max="0.035" step="0.001" value="0.015">
+            </div>
+          </div>
+          <div class="lab-controls">
+            <div class="pid-presets">
+              <button type="button" class="lab-btn" data-pid-preset="tuned">Well-Tuned</button>
+              <button type="button" class="lab-btn" data-pid-preset="oscillate">High K<sub>p</sub></button>
+              <button type="button" class="lab-btn" data-pid-preset="sluggish">Low K<sub>p</sub></button>
+            </div>
+            <div class="pid-presets">
+              <button type="button" class="lab-btn" id="pid-nudge">Nudge Car</button>
+              <button type="button" class="lab-btn" id="pid-reset">Reset</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- IK Cursor Arm Panel -->
+        <div class="lab-panel" data-lab-panel="ik">
+          <div class="ik-toggle-card">
+            <div>
+              <h3>2-Link Inverse Kinematics Cursor Arm</h3>
+              <p>Anchors a lightweight articulated robot arm to the bottom-right corner of the page. It tracks your cursor using analytical 2-link IK and pinches its gripper whenever you click.</p>
+            </div>
+            <button type="button" class="lab-btn lab-btn-accent" id="ik-toggle-btn">Enable IK Arm</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <script src="/js/site.js"></script>
+  <script src="/js/lab.js"></script>
 
 </body>
 
